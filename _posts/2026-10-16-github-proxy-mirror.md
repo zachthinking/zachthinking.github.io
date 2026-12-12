@@ -26,7 +26,7 @@ related: [docker-desktop-mirror, huggingface-mirror]
 用法：**把原始 GitHub 链接完整拼在镜像地址后面**即可，不用改链接本身。
 
 <div style="border-left:4px solid #2b6cb0;background:#f7f8fa;padding:12px 16px;margin:16px 0;font-size:14px;color:#3f3f3f;">
-  🔭 在线测速和最新线路：<a href="https://mirroradar.com/github/" style="color:#2b6cb0;">镜像雷达 · GitHub</a>
+  🔭 在线测速和最新线路：<a href="https://mirroradar.com/github/?utm_source=github_io&utm_medium=article&utm_campaign=mirror_radar&utm_content=github_article" data-cta="github_article" target="_blank" rel="noopener" style="color:#2b6cb0;">镜像雷达 · GitHub</a>
 </div>
 
 <div style="border-left:4px solid #2b6cb0;background:#f7f8fa;padding:12px 16px;margin:16px 0;font-size:14px;color:#3f3f3f;">

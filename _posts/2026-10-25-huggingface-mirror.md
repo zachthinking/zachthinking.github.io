@@ -25,7 +25,7 @@ related: [github-proxy-mirror, docker-desktop-mirror]
 | aifasthub.com | 约 2.87 MB/s | 本次速度更快，可作备用 |
 
 <div style="border-left:4px solid #2b6cb0;background:#f7f8fa;padding:12px 16px;margin:16px 0;font-size:14px;color:#3f3f3f;">
-  🔭 在线测速和最新线路：<a href="https://mirroradar.com/huggingface/" style="color:#2b6cb0;">镜像雷达 · HuggingFace</a>
+  🔭 在线测速和最新线路：<a href="https://mirroradar.com/huggingface/?utm_source=github_io&utm_medium=article&utm_campaign=mirror_radar&utm_content=huggingface_article" data-cta="huggingface_article" target="_blank" rel="noopener" style="color:#2b6cb0;">镜像雷达 · HuggingFace</a>
 </div>
 
 ## 用法一：网页直接换域名

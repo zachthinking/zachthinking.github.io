@@ -19,7 +19,7 @@ related: [github-proxy-mirror, huggingface-mirror]
 - `https://docker.xuanyuan.me`（约 24 秒）
 
 <div style="border-left:4px solid #2b6cb0;background:#f7f8fa;padding:12px 16px;margin:16px 0;font-size:14px;color:#3f3f3f;">
-  🔭 在线测速和最新线路：<a href="https://mirroradar.com/docker/" style="color:#2b6cb0;">镜像雷达 · Docker</a>
+  🔭 在线测速和最新线路：<a href="https://mirroradar.com/docker/?utm_source=github_io&utm_medium=article&utm_campaign=mirror_radar&utm_content=docker_article" data-cta="docker_article" target="_blank" rel="noopener" style="color:#2b6cb0;">镜像雷达 · Docker</a>
 </div>
 
 可以一键复制到 `daemon.json` 文件，或 `Docker Desktop` 的 `Docker Engine` 菜单下（建议全部写上，Docker 会按顺序尝试，失效自动 fallback）：

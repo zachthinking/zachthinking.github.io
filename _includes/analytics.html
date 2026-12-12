@@ -6,4 +6,29 @@
   gtag('js', new Date());
 
   gtag('config', 'G-ZM7KN1DZ25');
+
+  // 导流埋点：统计指向 mirroradar.com 的出站点击
+  document.addEventListener('click', function (event) {
+    var target = event.target instanceof Element ? event.target : event.target.parentElement;
+    var link = target && target.closest('a[href]');
+    if (!link) return;
+
+    var url;
+    try {
+      url = new URL(link.href);
+    } catch (error) {
+      return;
+    }
+    if (url.hostname !== 'mirroradar.com' && url.hostname !== 'www.mirroradar.com') return;
+
+    gtag('event', 'outbound_click', {
+      link_url: url.href,
+      link_domain: url.hostname,
+      link_text: (link.textContent || '').trim().slice(0, 100),
+      cta_placement: link.getAttribute('data-cta') || 'unknown',
+      cta_url: url.href,
+      outbound: true,
+      transport_type: 'beacon'
+    });
+  }, true);
 </script>
