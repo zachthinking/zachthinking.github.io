@@ -27,7 +27,6 @@ related: [docker-desktop-mirror, huggingface-mirror]
 - `https://tvv.tw/`（四项全部通过）
 - `https://ghproxy.imciel.com/`（四项全部通过）
 - `https://fastgit.cc/`（四项全部通过）
-- `https://git.669966.xyz/`（四项全部通过）
 
 以前常被推荐的 `ghproxy.net` 本次复测源码包返回 500、clone 超时；`ghfast.top` 复测失败，已一起移出推荐列表。
 
@@ -94,6 +93,7 @@ related: [docker-desktop-mirror, huggingface-mirror]
 以下曾经流行的地址请直接跳过（除特别标注外，结果为 2026 年 10 月 25 日复测）：
 
 - `ghfast.top`（2026 年 12 月 12 日复测下载失败，已移出推荐列表）
+- `git.669966.xyz`（2026 年 12 月 12 日复测连接超时，已移出推荐列表）
 - `ghproxy.net`（2026 年 12 月 12 日复测源码包返回 500、clone 超时）
 - `gh.idayer.com` / `ghfile.geekertao.top`（2026 年 12 月 12 日复测全部请求返回 429 限流）
 - `gh.llkk.cc`（2026 年 11 月 12 日复测连接超时）
