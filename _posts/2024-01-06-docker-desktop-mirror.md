@@ -3,6 +3,7 @@ layout: post
 title: "Windows Docker Desktop 配置国内镜像源教程（2026年11月实测）"
 date: 2026-10-25 14:00:00 +0800
 modified_date: 2026-11-12
+last_modified_at: 2026-11-12
 description: "2026 年 11 月国内实测 5 个可用 Docker 镜像源，附 Windows Docker Desktop daemon.json 一键复制配置和完整 docker pull 验证结果。"
 categories: [Docker, 教程]
 tags: [docker, windows, 镜像源]
@@ -18,8 +19,10 @@ related: [github-proxy-mirror, huggingface-mirror]
 - `https://docker.m.daocloud.io`（约 13 秒）
 - `https://docker.xuanyuan.me`（约 24 秒）
 
-<div style="border-left:4px solid #2b6cb0;background:#f7f8fa;padding:12px 16px;margin:16px 0;font-size:14px;color:#3f3f3f;">
-  🔭 在线测速和最新线路：<a href="https://mirroradar.com/docker/?utm_source=github_io&utm_medium=article&utm_campaign=mirror_radar&utm_content=docker_article" data-cta="docker_article" target="_blank" rel="noopener" style="color:#2b6cb0;">镜像雷达 · Docker</a>
+<div style="border:1px solid #bfdbfe;background:#eff6ff;padding:14px 16px;margin:16px 0;border-radius:8px;font-size:14px;line-height:1.8;color:#1f2937;">
+  <strong>不想逐条试？</strong>
+  打开 <a href="https://mirroradar.com/docker/?utm_source=github_io&amp;utm_medium=article&amp;utm_campaign=mirror_radar&amp;utm_content=docker_article_top" data-cta="docker_article_top" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:600;">镜像雷达</a>，按你当前的网络自动测速，直接给出可用线路和加速链接。
+  <span style="color:#6b7280;">也可以</span> <a href="#config" style="color:#1d4ed8;">继续看下方配置步骤 ↓</a>
 </div>
 
 可以一键复制到 `daemon.json` 文件，或 `Docker Desktop` 的 `Docker Engine` 菜单下（建议全部写上，Docker 会按顺序尝试，失效自动 fallback）：
@@ -134,6 +137,8 @@ function copyDockerConfig() {
 - 华为云：`https://mirrors.huaweicloud.com/repository/docker-ce`
 - 中科大：`https://mirrors.ustc.edu.cn/docker-ce`
 - 网易：`https://mirrors.163.com/docker-ce`
+
+<span id="config"></span>
 
 ## 配置步骤
 

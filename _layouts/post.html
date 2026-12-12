@@ -18,10 +18,11 @@ layout: default
       <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
         {{ page.date | date: date_format }}
       </time>
-      {%- if page.modified_date -%}
-        ~ 
-        <time class="dt-modified" datetime="{{ page.modified_date | date_to_xmlschema }}" itemprop="dateModified">
-          {{ page.modified_date | date: date_format }}
+      {%- assign modified_at = page.last_modified_at | default: page.modified_date -%}
+      {%- if modified_at -%}
+        ~
+        <time class="dt-modified" datetime="{{ modified_at | date_to_xmlschema }}" itemprop="dateModified">
+          {{ modified_at | date: date_format }}
         </time>
       {%- endif -%}
       {%- if page.author -%}

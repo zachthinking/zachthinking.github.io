@@ -3,6 +3,7 @@ layout: post
 title: "hf-mirror.com：HuggingFace 国内镜像加速实测（2026年11月）"
 date: 2026-10-25 15:30:00 +0800
 modified_date: 2026-11-12
+last_modified_at: 2026-11-12
 description: "2026 年 11 月国内实测 hf-mirror.com 与 aifasthub.com，提供 HuggingFace 模型网页下载、HF_ENDPOINT 环境变量和 hf download 配置方法。"
 categories: [HuggingFace, 教程]
 tags: [huggingface, hf-mirror, 镜像, 加速, AI]
@@ -24,9 +25,13 @@ related: [github-proxy-mirror, docker-desktop-mirror]
 | **hf-mirror.com** | **约 1.85 MB/s** | 稳定可用，首选 |
 | aifasthub.com | 约 2.87 MB/s | 本次速度更快，可作备用 |
 
-<div style="border-left:4px solid #2b6cb0;background:#f7f8fa;padding:12px 16px;margin:16px 0;font-size:14px;color:#3f3f3f;">
-  🔭 在线测速和最新线路：<a href="https://mirroradar.com/huggingface/?utm_source=github_io&utm_medium=article&utm_campaign=mirror_radar&utm_content=huggingface_article" data-cta="huggingface_article" target="_blank" rel="noopener" style="color:#2b6cb0;">镜像雷达 · HuggingFace</a>
+<div style="border:1px solid #bfdbfe;background:#eff6ff;padding:14px 16px;margin:16px 0;border-radius:8px;font-size:14px;line-height:1.8;color:#1f2937;">
+  <strong>不想逐条试？</strong>
+  打开 <a href="https://mirroradar.com/huggingface/?utm_source=github_io&amp;utm_medium=article&amp;utm_campaign=mirror_radar&amp;utm_content=huggingface_article_top" data-cta="huggingface_article_top" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:600;">镜像雷达</a>，按你当前的网络自动测速，直接给出可用线路和加速链接。
+  <span style="color:#6b7280;">也可以</span> <a href="#usage" style="color:#1d4ed8;">继续看下方配置方法 ↓</a>
 </div>
+
+<span id="usage"></span>
 
 ## 用法一：网页直接换域名
 

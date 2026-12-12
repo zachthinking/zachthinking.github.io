@@ -3,6 +3,7 @@ layout: post
 title: "GitHub 加速镜像最新可用地址（2026年12月实测）"
 date: 2026-10-25 12:00:00 +0800
 modified_date: 2026-12-12
+last_modified_at: 2026-12-12
 description: "2026 年 12 月国内实测 GitHub 加速镜像，提供 raw 文件、源码包、release 附件和 git clone 可用地址及一键复制示例。"
 categories: [GitHub, 教程]
 tags: [github, 镜像, 加速, ghproxy]
@@ -10,18 +11,25 @@ toc: true
 related: [docker-desktop-mirror, huggingface-mirror]
 ---
 
-**最新说明**：GitHub 直连在国内时好时坏，raw 和 release 下载经常超时。以下加速地址于 **2026 年 12 月 12 日在国内网络实测**（raw 文件、源码包、release 附件、`git clone` 四种方式逐项验证，示例均使用真实仓库 `octocat/Hello-World`）：
+**最新说明**：GitHub 直连在国内时好时坏，raw 和 release 下载经常超时。以下加速地址于 **2026 年 12 月 12 日在国内网络实测**（raw 文件、源码包、release 附件、`git clone` 四种方式逐项验证，示例均使用真实仓库 `octocat/Hello-World`）。
 
-- `https://ghfast.top/`（四项全部通过；不同时段速度波动较大）
+<div style="border:1px solid #bfdbfe;background:#eff6ff;padding:14px 16px;margin:16px 0;border-radius:8px;font-size:14px;line-height:1.8;color:#1f2937;">
+  <strong>不想逐条试？</strong>
+  打开 <a href="https://mirroradar.com/github/?utm_source=github_io&amp;utm_medium=article&amp;utm_campaign=mirror_radar&amp;utm_content=github_article_top" data-cta="github_article_top" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:600;">镜像雷达</a>，按你当前的网络自动测速，直接给出可用线路和加速链接。
+  <span style="color:#6b7280;">也可以</span> <a href="#mirror-list" style="color:#1d4ed8;">继续看下方实测列表 ↓</a>
+</div>
+
+<h2 id="mirror-list">2026 年 12 月实测列表</h2>
+
+- `https://gh-proxy.com/`（首选，四项全部通过；大文件建议配合断点续传）
 - `https://xsadwsd.kdns.fr/`（四项全部通过；Release 下载较快）
 - `https://github.ednovas.xyz/`（四项全部通过；延迟偏高）
 - `https://tvv.tw/`（四项全部通过）
 - `https://ghproxy.imciel.com/`（四项全部通过）
 - `https://fastgit.cc/`（四项全部通过）
 - `https://git.669966.xyz/`（四项全部通过）
-- `https://gh-proxy.com/`（四项全部通过；Release 大文件偏慢）
 
-以前常被推荐的 `https://ghproxy.net/` 本次复测源码包返回 500、clone 超时，暂时不要再用了。
+以前常被推荐的 `ghproxy.net` 本次复测源码包返回 500、clone 超时；`ghfast.top` 复测失败，已一起移出推荐列表。
 
 用法：**把原始 GitHub 链接完整拼在镜像地址后面**即可，不用改链接本身。
 
@@ -40,7 +48,7 @@ related: [docker-desktop-mirror, huggingface-mirror]
     <strong>git clone 加速（示例）</strong>
     <button onclick="copyBlock('cmd-clone')" style="padding:6px 12px;font-size:12px;cursor:pointer;border:1px solid #ccc;border-radius:4px;background:#fff;">一键复制</button>
   </div>
-  <pre id="cmd-clone" style="margin:0;font-size:13px;overflow:auto;background:#f6f8fa;padding:12px;border-radius:6px;">git clone https://ghfast.top/https://github.com/octocat/Hello-World</pre>
+  <pre id="cmd-clone" style="margin:0;font-size:13px;overflow:auto;background:#f6f8fa;padding:12px;border-radius:6px;">git clone https://gh-proxy.com/https://github.com/octocat/Hello-World</pre>
 </div>
 
 <div style="border:1px solid #e1e4e8;border-radius:6px;padding:16px;margin:16px 0;">
@@ -48,7 +56,7 @@ related: [docker-desktop-mirror, huggingface-mirror]
     <strong>raw 文件加速（示例）</strong>
     <button onclick="copyBlock('cmd-raw')" style="padding:6px 12px;font-size:12px;cursor:pointer;border:1px solid #ccc;border-radius:4px;background:#fff;">一键复制</button>
   </div>
-  <pre id="cmd-raw" style="margin:0;font-size:13px;overflow:auto;background:#f6f8fa;padding:12px;border-radius:6px;">https://ghfast.top/https://raw.githubusercontent.com/octocat/Hello-World/master/README</pre>
+  <pre id="cmd-raw" style="margin:0;font-size:13px;overflow:auto;background:#f6f8fa;padding:12px;border-radius:6px;">https://gh-proxy.com/https://raw.githubusercontent.com/octocat/Hello-World/master/README</pre>
 </div>
 
 <div style="border:1px solid #e1e4e8;border-radius:6px;padding:16px;margin:16px 0;">
@@ -56,7 +64,7 @@ related: [docker-desktop-mirror, huggingface-mirror]
     <strong>release 附件加速（示例）</strong>
     <button onclick="copyBlock('cmd-release')" style="padding:6px 12px;font-size:12px;cursor:pointer;border:1px solid #ccc;border-radius:4px;background:#fff;">一键复制</button>
   </div>
-  <pre id="cmd-release" style="margin:0;font-size:13px;overflow:auto;background:#f6f8fa;padding:12px;border-radius:6px;">https://ghfast.top/https://github.com/lightpanda-io/browser/releases/download/1.0.2/lightpanda-x86_64-linux</pre>
+  <pre id="cmd-release" style="margin:0;font-size:13px;overflow:auto;background:#f6f8fa;padding:12px;border-radius:6px;">https://gh-proxy.com/https://github.com/lightpanda-io/browser/releases/download/1.0.2/lightpanda-x86_64-linux</pre>
 </div>
 
 第一个镜像失效时，把前缀换成列表里的其他地址即可。
@@ -85,6 +93,7 @@ related: [docker-desktop-mirror, huggingface-mirror]
 
 以下曾经流行的地址请直接跳过（除特别标注外，结果为 2026 年 10 月 25 日复测）：
 
+- `ghfast.top`（2026 年 12 月 12 日复测下载失败，已移出推荐列表）
 - `ghproxy.net`（2026 年 12 月 12 日复测源码包返回 500、clone 超时）
 - `gh.idayer.com` / `ghfile.geekertao.top`（2026 年 12 月 12 日复测全部请求返回 429 限流）
 - `gh.llkk.cc`（2026 年 11 月 12 日复测连接超时）
