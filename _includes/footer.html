@@ -6,15 +6,14 @@
                 <a href="https://jekyllrb.com" class="text-blue-600 hover:text-blue-800">Jekyll</a> and
                 <a href="https://tailwindcss.com" class="text-blue-600 hover:text-blue-800">Tailwind CSS</a>.
             </p>
-            <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+            {% comment %} 不蒜子原接口已 502 不可用，改用兼容其标签的 Vercount {% endcomment %}
+            <script defer src="https://events.vercount.one/js"></script>
             {% comment %} word-count.js 由 post 布局按需加载，页脚不再全局重复引入 {% endcomment %}
 
             <div class="text-center text-gray-600 text-sm mb-4 flex items-center space-x-4">
-                <span>
-                    本站总访问量<span id="busuanzi_value_site_pv"></span>次
-                    本站访客数<span id="busuanzi_value_site_uv"></span>人次
-                    本文总阅读量<span id="busuanzi_value_page_pv"></span>次
-                </span>
+                <span id="busuanzi_container_site_pv" style="display: none">本站总访问量<span id="busuanzi_value_site_pv"></span>次</span>
+                <span id="busuanzi_container_site_uv" style="display: none">本站访客数<span id="busuanzi_value_site_uv"></span>人次</span>
+                <span id="busuanzi_container_page_pv" style="display: none">本文总阅读量<span id="busuanzi_value_page_pv"></span>次</span>
             </div>
             
             <!-- <div class="flex items-center space-x-4">
