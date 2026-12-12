@@ -18,6 +18,10 @@ related: [github-proxy-mirror, huggingface-mirror]
 - `https://docker.m.daocloud.io`（约 13 秒）
 - `https://docker.xuanyuan.me`（约 24 秒）
 
+<div style="border-left:4px solid #2b6cb0;background:#f7f8fa;padding:12px 16px;margin:16px 0;font-size:14px;color:#3f3f3f;">
+  🔭 在线测速和最新线路：<a href="https://mirroradar.com/docker/" style="color:#2b6cb0;">镜像雷达 · Docker</a>
+</div>
+
 可以一键复制到 `daemon.json` 文件，或 `Docker Desktop` 的 `Docker Engine` 菜单下（建议全部写上，Docker 会按顺序尝试，失效自动 fallback）：
 
 <div style="border:1px solid #e1e4e8;border-radius:6px;padding:16px;margin:16px 0;">
@@ -52,23 +56,6 @@ related: [github-proxy-mirror, huggingface-mirror]
 - `docker.1panel.live`（403，地区限制误伤，部分国内 IP 也被拦）
 - `registry.docker-cn.com`（连接超时，官方中国镜像早已关停）
 
-  <!-- 公众号 + 赞赏区 -->
-  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:24px;margin-top:16px;">
-    <div style="display:flex;flex-direction:column;align-items:center;">
-      <img src="/assets/images/mp-zha-ke-ai-si-qr.jpg"
-           style="width:200px;height:200px;border-radius:6px;" />
-      <div style="font-size:13px;color:#666;margin-top:8px;text-align:center;max-width:220px;">
-        📮 公众号「扎克爱思」：这里写工具，那里写生活——一个程序员如何让 AI 接管自己的工作、健康和投资
-      </div>
-    </div>
-    <div style="display:flex;flex-direction:column;align-items:center;">
-      <img src="https://cdn.zachthinking.com/donate_wechat.png"
-           style="width:200px;height:200px;border-radius:6px;" />
-      <div style="font-size:13px;color:#666;margin-top:8px;text-align:center;max-width:220px;">
-        ☕ 如果这个配置帮你节省了时间，可以扫码支持一下
-      </div>
-    </div>
-  </div>
 
 <!-- Toast 提示 -->
 <div id="copy-toast" style="
@@ -202,26 +189,6 @@ docker info
 ```
 
 在输出信息中，找到 `Registry Mirrors` 部分，如果显示了你配置的镜像源地址，说明配置成功。
-
-## 用云服务器跑 Docker：先领阿里云 8 折优惠券
-
-本地容器跑通后，如果要让网站、API 或自动化任务长期在公网运行，可以把它部署到阿里云轻量应用服务器或 ECS。我的云小站目前可领 **8 折优惠券**，可用于页面列出的适用云产品；实际使用门槛和有效期以领取页及结算页为准。
-
-<div style="border:1px solid #fed7aa;background:#fffaf5;border-radius:6px;padding:16px;margin:16px 0;">
-  <a href="https://www.aliyun.com/minisite/goods?userCode=ovyc4rns"
-     target="_blank"
-     rel="sponsored nofollow noopener"
-     data-cps-partner="aliyun"
-     data-cps-product="cloud_server"
-     data-cps-source-page="docker-desktop-mirror"
-     data-cps-placement="docker_server_section"
-     style="display:inline-block;padding:10px 18px;border-radius:6px;background:#ea580c;color:#fff;text-decoration:none;font-weight:600;">
-    领取阿里云 8 折优惠券
-  </a>
-  <p style="margin:12px 0 0;font-size:13px;color:#666;line-height:1.7;">
-    推广说明：这是返佣链接。通过它购买符合条件的产品，我会获得返佣，不会增加你的购买成本；实际优惠与返佣均以阿里云规则为准。
-  </p>
-</div>
 
 ## 使用阿里云镜像源
 

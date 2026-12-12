@@ -24,6 +24,10 @@ related: [github-proxy-mirror, docker-desktop-mirror]
 | **hf-mirror.com** | **约 1.85 MB/s** | 稳定可用，首选 |
 | aifasthub.com | 约 2.87 MB/s | 本次速度更快，可作备用 |
 
+<div style="border-left:4px solid #2b6cb0;background:#f7f8fa;padding:12px 16px;margin:16px 0;font-size:14px;color:#3f3f3f;">
+  🔭 在线测速和最新线路：<a href="https://mirroradar.com/huggingface/" style="color:#2b6cb0;">镜像雷达 · HuggingFace</a>
+</div>
+
 ## 用法一：网页直接换域名
 
 把 `huggingface.co` 换成 `hf-mirror.com`，其余路径不变：
@@ -75,28 +79,6 @@ pip install modelscope
 modelscope download --model Qwen/Qwen2-0.5B
 ```
 
-## 不想下载模型：直接调用百炼大模型 API
-
-如果只是做问答、翻译或 AI 应用，不一定要先把模型下载到本地。阿里云百炼提供通义千问等模型的 API，可以省去本地部署和显卡成本，适合先小量验证需求。
-
-通过我的云小站可以领取一张 **8 折优惠券**，页面也提供百炼模型推理、知识库等产品。优惠券的适用产品、使用门槛和有效期以阿里云领取页及结算页为准。
-
-<div style="border:1px solid #fed7aa;background:#fffaf5;border-radius:6px;padding:16px;margin:16px 0;">
-  <a href="https://www.aliyun.com/minisite/goods?userCode=ovyc4rns"
-     target="_blank"
-     rel="sponsored nofollow noopener"
-     data-cps-partner="aliyun"
-     data-cps-product="bailian"
-     data-cps-source-page="huggingface-mirror"
-     data-cps-placement="model_api_section"
-     style="display:inline-block;padding:10px 18px;border-radius:6px;background:#ea580c;color:#fff;text-decoration:none;font-weight:600;">
-    领取阿里云 8 折优惠券
-  </a>
-  <p style="margin:12px 0 0;font-size:13px;color:#666;line-height:1.7;">
-    推广说明：这是返佣链接。通过它购买符合条件的产品，我会获得返佣，不会增加你的购买成本；实际优惠与返佣均以阿里云规则为准。
-  </p>
-</div>
-
 ## 常见问题
 
 **为什么直连时好时坏？**
@@ -122,20 +104,3 @@ function copyBlock(id) {
 }
 </script>
 
-  <!-- 公众号 + 赞赏区 -->
-  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:24px;margin-top:16px;">
-    <div style="display:flex;flex-direction:column;align-items:center;">
-      <img src="/assets/images/mp-zha-ke-ai-si-qr.jpg"
-           style="width:200px;height:200px;border-radius:6px;" />
-      <div style="font-size:13px;color:#666;margin-top:8px;text-align:center;max-width:220px;">
-        📮 公众号「扎克爱思」：这里写工具，那里写生活——一个程序员如何让 AI 接管自己的工作、健康和投资
-      </div>
-    </div>
-    <div style="display:flex;flex-direction:column;align-items:center;">
-      <img src="https://cdn.zachthinking.com/donate_wechat.png"
-           style="width:200px;height:200px;border-radius:6px;" />
-      <div style="font-size:13px;color:#666;margin-top:8px;text-align:center;max-width:220px;">
-        ☕ 如果这份实测帮你节省了时间，可以扫码支持一下
-      </div>
-    </div>
-  </div>
